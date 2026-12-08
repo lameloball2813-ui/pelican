@@ -1,0 +1,12 @@
+/target
+**/*.rs.bk
+
+
+# Pelican: made by Setup.cmd on each PC
+/bin/
+/cache/
+/data/
+/Play.cmd
+/pelican.ini
+*.log
+controls.ini
